@@ -1,4 +1,9 @@
-[![yuanY — Open my research notebook](assets/night-sakura.webp)](https://shooterli.github.io/torchtitan-rl-lab/)
+<a href="https://shooterli.github.io/torchtitan-rl-lab/">
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/night-sakura-fall.webp">
+    <img src="assets/night-sakura.webp" alt="yuanY — Open my research notebook" width="100%">
+  </picture>
+</a>
 
 <!-- Banner adapted from みんちりえ「春の公園（夜）」 https://min-chi.material.jp/fm/bg_c/park_in_spring/ -->
 
