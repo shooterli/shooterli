@@ -1,12 +1,17 @@
-# yuanY
+[![yuanY — Open my research notebook](assets/night-sakura.webp)](https://shooterli.github.io/torchtitan-rl-lab/)
 
-I'm a final-year Software Engineering undergraduate at **Tsinghua University**. I currently intern at **Kling**, where I work on accelerating distributed training.
+<!-- Banner adapted from みんちりえ「春の公園（夜）」 https://min-chi.material.jp/fm/bg_c/park_in_spring/ -->
 
-![Illustration of parallel paths converging and branching](assets/parallel-paths.svg)
+I'm a final-year Software Engineering student at **Tsinghua University** and an intern at **Kling AI**, where I work on speeding up distributed training. My research interests are **RL** and **DiT**.
 
-**Research interests** · RL, DiT
+### [TorchTitan RL Lab](https://github.com/shooterli/torchtitan-rl-lab)
 
-## Education
+When does overlapping rollout generation with policy updates improve throughput, and how far behind does the rollout policy fall?
 
-- **Tsinghua University** · Software Engineering, final-year undergraduate.
-- **Tsinghua SIGS** · Planned two-year professional master's in [Big Data Technology and Engineering](https://www.sigs.tsinghua.edu.cn/en/2020/0914/c1668a18571/page.htm).
+My CPU simulator tracks throughput and policy lag under different scheduling strategies. In the interactive timeline, you can move a request’s arrival time to see how a weight swap changes its wait.
+
+[Research notes (中文)](https://shooterli.github.io/torchtitan-rl-lab/#notes) · [CPU simulator](https://github.com/shooterli/torchtitan-rl-lab/blob/main/simulate_scheduling.py) · [Interactive timeline](https://shooterli.github.io/torchtitan-rl-lab/swap-timeline.html)
+
+### Education
+
+I plan to pursue a two-year professional master's in [Big Data Technology and Engineering](https://www.sigs.tsinghua.edu.cn/en/2020/0914/c1668a18571/page.htm) at **Tsinghua SIGS**.
